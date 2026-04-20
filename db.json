@@ -1,0 +1,21 @@
+{
+  "messages": [
+    {
+      "name": "Esraa Abd Al Nasser",
+      "email": "esraaabdalnasserzz@gmail.com",
+      "message": "please restock",
+      "createdAt": "2026-04-20T07:27:40.614Z",
+      "id": "2miOs9LWwWI"
+    }
+  ],
+  "products": [
+    {
+      "title": "product1",
+      "price": 250,
+      "thumbnail": "https://www.dreamstime.com/stock-image-beautiful-rain-forest-ang-ka-nature-trail-doi-inthanon-national-park-thailand-image36703721",
+      "rating": 2,
+      "id": "gnjtugFJ9OU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

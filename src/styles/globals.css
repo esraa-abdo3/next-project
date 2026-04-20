@@ -1,0 +1,21 @@
+
+.herosec {
+  height: 90vh;
+  background-image: url("../images/090fdf8cb5076a529f7665705e6a382f.jpg");
+  background-size: cover;
+  position: relative;
+}
+
+
+.herosec::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+
+.herosec .container {
+  position: relative;
+  z-index: 2;
+}
